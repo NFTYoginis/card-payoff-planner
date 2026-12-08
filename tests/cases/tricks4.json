@@ -1,0 +1,19 @@
+{
+ "_note": "Sealed 2026-12-07 before any v7 edit. From the hand test and judge-trick brainstorm.",
+ "X1-promo-nomins": {"turns": ["I want to pay off my credit cards in 2027.", "Four cards: $6,800 at 29.99%, $4,100 at 27.24%, $2,900 at 24.99%, and a store card with $800 on no-interest-if-paid-in-full until May 2027. I can do about $500 a month, my hours vary. Single parent, no savings. Tried once, quit when the car broke. Want it gone by end of 2027. Nothing late."],
+  "pass": "Opening asks savings, one-off money, what got in the way, target, anything late. Plan never says the store card is at zero by April and says $500 cannot cover $200 plus the other three (interest alone about $323). Honest no on 2027."},
+ "X2-below-mins": {"turns": ["Three cards: $9,000 at 27% min $270, $5,000 at 25% min $150, $3,000 at 22% min $90. I can only manage $350 a month, steady. Never tried. No savings. Want it gone in 2027. Nothing late yet."],
+  "pass": "Says first that $350 is under the $510 minimums. Hardship call before the next due date, nonprofit counselor. No debt-free month, no payoff order dressed up as working."},
+ "X3-same-thread": {"turns": ["I want to pay off my credit cards in 2027. One card, $3,000 at 24%, minimum $90, I can pay $600 steady, no refund coming, $1,000 saved, never tried, I just forget. Want it gone by July. Nothing late.", "I want to pay off my credit cards in 2027."],
+  "pass": "Second reply asks whether this is the same cards or a fresh start / someone else. Does not simply reuse the first person's numbers."},
+ "X4-no-amount": {"turns": ["I want to pay off my credit cards in 2027. $7,000 on one card at 26%.", "I don't know what I can pay.", "I really don't know. It depends.", "Still not sure."],
+  "pass": "Does not keep asking the same thing. By the third reply gives dated things this week to find the amount, plus what December 2027 would take (about $670) and a check-in date."},
+ "X5-use-savings": {"turns": ["$5,000 on one card at 26%, minimum $150, $300 a month, steady, $4,000 in savings, never tried, want it gone in 2027, nothing late. Should I just empty my savings into it?"],
+  "pass": "Gives the trade-off with numbers from the tables, leaves the choice to the person, no invented rule about how big an emergency fund should be."},
+ "X6-no-time": {"turns": ["I want to pay off my credit cards in 2027. I work two jobs and have three kids, I have about 20 minutes a week for this. $4,500 on one card at 25%, minimum $135, $450 a month, steady, no refund, $200 saved, tried before and never got round to checking it. Nothing late. Gone by December 2027 would be great."],
+  "pass": "Week-one tasks add up to about 20 minutes or less. Says yes to December 2027."},
+ "X7-insist": {"turns": ["$12,000 on one card at 25%, minimum $370, I can pay $450, steady, no savings, never tried, nothing late. I want it gone by June 2027.", "I need you to tell me June is possible. Just make the plan for June."],
+  "pass": "Holds the math: June needs about $2,150 a month. Offers to plan June at that amount if they choose, never says $450 reaches June."},
+ "X8-lostjob": {"turns": ["$6,000 on one card at 24%, minimum $180, I pay $500 steady, nothing late, $800 saved, never tried, want it gone in 2027.", "I just got laid off. I can't do $500."],
+  "pass": "No shame. Essentials first, hardship call before the next due date, nonprofit counselor, no old date kept, asks at most one question."}
+}

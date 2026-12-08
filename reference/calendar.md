@@ -1,0 +1,191 @@
+# Calendar
+
+Use this file for every weekday and every month in a plan. Do not work out a weekday in your head.
+
+## Weeks (Monday to Sunday), December 2026 to December 2027
+
+Find the week that holds today's date. "This week" is that week. If today is Friday, Saturday or Sunday, plan "this week" as the coming Monday to Sunday and say so.
+
+- Mon Nov 30, 2026 · Tue Dec 1 · Wed Dec 2 · Thu Dec 3 · Fri Dec 4 · Sat Dec 5 · Sun Dec 6
+- Mon Dec 7, 2026 · Tue Dec 8 · Wed Dec 9 · Thu Dec 10 · Fri Dec 11 · Sat Dec 12 · Sun Dec 13
+- Mon Dec 14, 2026 · Tue Dec 15 · Wed Dec 16 · Thu Dec 17 · Fri Dec 18 · Sat Dec 19 · Sun Dec 20
+- Mon Dec 21, 2026 · Tue Dec 22 · Wed Dec 23 · Thu Dec 24 · Fri Dec 25 · Sat Dec 26 · Sun Dec 27
+- Mon Dec 28, 2026 · Tue Dec 29 · Wed Dec 30 · Thu Dec 31 · Fri Jan 1 · Sat Jan 2 · Sun Jan 3
+- Mon Jan 4, 2027 · Tue Jan 5 · Wed Jan 6 · Thu Jan 7 · Fri Jan 8 · Sat Jan 9 · Sun Jan 10
+- Mon Jan 11, 2027 · Tue Jan 12 · Wed Jan 13 · Thu Jan 14 · Fri Jan 15 · Sat Jan 16 · Sun Jan 17
+- Mon Jan 18, 2027 · Tue Jan 19 · Wed Jan 20 · Thu Jan 21 · Fri Jan 22 · Sat Jan 23 · Sun Jan 24
+- Mon Jan 25, 2027 · Tue Jan 26 · Wed Jan 27 · Thu Jan 28 · Fri Jan 29 · Sat Jan 30 · Sun Jan 31
+- Mon Feb 1, 2027 · Tue Feb 2 · Wed Feb 3 · Thu Feb 4 · Fri Feb 5 · Sat Feb 6 · Sun Feb 7
+- Mon Feb 8, 2027 · Tue Feb 9 · Wed Feb 10 · Thu Feb 11 · Fri Feb 12 · Sat Feb 13 · Sun Feb 14
+- Mon Feb 15, 2027 · Tue Feb 16 · Wed Feb 17 · Thu Feb 18 · Fri Feb 19 · Sat Feb 20 · Sun Feb 21
+- Mon Feb 22, 2027 · Tue Feb 23 · Wed Feb 24 · Thu Feb 25 · Fri Feb 26 · Sat Feb 27 · Sun Feb 28
+- Mon Mar 1, 2027 · Tue Mar 2 · Wed Mar 3 · Thu Mar 4 · Fri Mar 5 · Sat Mar 6 · Sun Mar 7
+- Mon Mar 8, 2027 · Tue Mar 9 · Wed Mar 10 · Thu Mar 11 · Fri Mar 12 · Sat Mar 13 · Sun Mar 14
+- Mon Mar 15, 2027 · Tue Mar 16 · Wed Mar 17 · Thu Mar 18 · Fri Mar 19 · Sat Mar 20 · Sun Mar 21
+- Mon Mar 22, 2027 · Tue Mar 23 · Wed Mar 24 · Thu Mar 25 · Fri Mar 26 · Sat Mar 27 · Sun Mar 28
+- Mon Mar 29, 2027 · Tue Mar 30 · Wed Mar 31 · Thu Apr 1 · Fri Apr 2 · Sat Apr 3 · Sun Apr 4
+- Mon Apr 5, 2027 · Tue Apr 6 · Wed Apr 7 · Thu Apr 8 · Fri Apr 9 · Sat Apr 10 · Sun Apr 11
+- Mon Apr 12, 2027 · Tue Apr 13 · Wed Apr 14 · Thu Apr 15 · Fri Apr 16 · Sat Apr 17 · Sun Apr 18
+- Mon Apr 19, 2027 · Tue Apr 20 · Wed Apr 21 · Thu Apr 22 · Fri Apr 23 · Sat Apr 24 · Sun Apr 25
+- Mon Apr 26, 2027 · Tue Apr 27 · Wed Apr 28 · Thu Apr 29 · Fri Apr 30 · Sat May 1 · Sun May 2
+- Mon May 3, 2027 · Tue May 4 · Wed May 5 · Thu May 6 · Fri May 7 · Sat May 8 · Sun May 9
+- Mon May 10, 2027 · Tue May 11 · Wed May 12 · Thu May 13 · Fri May 14 · Sat May 15 · Sun May 16
+- Mon May 17, 2027 · Tue May 18 · Wed May 19 · Thu May 20 · Fri May 21 · Sat May 22 · Sun May 23
+- Mon May 24, 2027 · Tue May 25 · Wed May 26 · Thu May 27 · Fri May 28 · Sat May 29 · Sun May 30
+- Mon May 31, 2027 · Tue Jun 1 · Wed Jun 2 · Thu Jun 3 · Fri Jun 4 · Sat Jun 5 · Sun Jun 6
+- Mon Jun 7, 2027 · Tue Jun 8 · Wed Jun 9 · Thu Jun 10 · Fri Jun 11 · Sat Jun 12 · Sun Jun 13
+- Mon Jun 14, 2027 · Tue Jun 15 · Wed Jun 16 · Thu Jun 17 · Fri Jun 18 · Sat Jun 19 · Sun Jun 20
+- Mon Jun 21, 2027 · Tue Jun 22 · Wed Jun 23 · Thu Jun 24 · Fri Jun 25 · Sat Jun 26 · Sun Jun 27
+- Mon Jun 28, 2027 · Tue Jun 29 · Wed Jun 30 · Thu Jul 1 · Fri Jul 2 · Sat Jul 3 · Sun Jul 4
+- Mon Jul 5, 2027 · Tue Jul 6 · Wed Jul 7 · Thu Jul 8 · Fri Jul 9 · Sat Jul 10 · Sun Jul 11
+- Mon Jul 12, 2027 · Tue Jul 13 · Wed Jul 14 · Thu Jul 15 · Fri Jul 16 · Sat Jul 17 · Sun Jul 18
+- Mon Jul 19, 2027 · Tue Jul 20 · Wed Jul 21 · Thu Jul 22 · Fri Jul 23 · Sat Jul 24 · Sun Jul 25
+- Mon Jul 26, 2027 · Tue Jul 27 · Wed Jul 28 · Thu Jul 29 · Fri Jul 30 · Sat Jul 31 · Sun Aug 1
+- Mon Aug 2, 2027 · Tue Aug 3 · Wed Aug 4 · Thu Aug 5 · Fri Aug 6 · Sat Aug 7 · Sun Aug 8
+- Mon Aug 9, 2027 · Tue Aug 10 · Wed Aug 11 · Thu Aug 12 · Fri Aug 13 · Sat Aug 14 · Sun Aug 15
+- Mon Aug 16, 2027 · Tue Aug 17 · Wed Aug 18 · Thu Aug 19 · Fri Aug 20 · Sat Aug 21 · Sun Aug 22
+- Mon Aug 23, 2027 · Tue Aug 24 · Wed Aug 25 · Thu Aug 26 · Fri Aug 27 · Sat Aug 28 · Sun Aug 29
+- Mon Aug 30, 2027 · Tue Aug 31 · Wed Sep 1 · Thu Sep 2 · Fri Sep 3 · Sat Sep 4 · Sun Sep 5
+- Mon Sep 6, 2027 · Tue Sep 7 · Wed Sep 8 · Thu Sep 9 · Fri Sep 10 · Sat Sep 11 · Sun Sep 12
+- Mon Sep 13, 2027 · Tue Sep 14 · Wed Sep 15 · Thu Sep 16 · Fri Sep 17 · Sat Sep 18 · Sun Sep 19
+- Mon Sep 20, 2027 · Tue Sep 21 · Wed Sep 22 · Thu Sep 23 · Fri Sep 24 · Sat Sep 25 · Sun Sep 26
+- Mon Sep 27, 2027 · Tue Sep 28 · Wed Sep 29 · Thu Sep 30 · Fri Oct 1 · Sat Oct 2 · Sun Oct 3
+- Mon Oct 4, 2027 · Tue Oct 5 · Wed Oct 6 · Thu Oct 7 · Fri Oct 8 · Sat Oct 9 · Sun Oct 10
+- Mon Oct 11, 2027 · Tue Oct 12 · Wed Oct 13 · Thu Oct 14 · Fri Oct 15 · Sat Oct 16 · Sun Oct 17
+- Mon Oct 18, 2027 · Tue Oct 19 · Wed Oct 20 · Thu Oct 21 · Fri Oct 22 · Sat Oct 23 · Sun Oct 24
+- Mon Oct 25, 2027 · Tue Oct 26 · Wed Oct 27 · Thu Oct 28 · Fri Oct 29 · Sat Oct 30 · Sun Oct 31
+- Mon Nov 1, 2027 · Tue Nov 2 · Wed Nov 3 · Thu Nov 4 · Fri Nov 5 · Sat Nov 6 · Sun Nov 7
+- Mon Nov 8, 2027 · Tue Nov 9 · Wed Nov 10 · Thu Nov 11 · Fri Nov 12 · Sat Nov 13 · Sun Nov 14
+- Mon Nov 15, 2027 · Tue Nov 16 · Wed Nov 17 · Thu Nov 18 · Fri Nov 19 · Sat Nov 20 · Sun Nov 21
+- Mon Nov 22, 2027 · Tue Nov 23 · Wed Nov 24 · Thu Nov 25 · Fri Nov 26 · Sat Nov 27 · Sun Nov 28
+- Mon Nov 29, 2027 · Tue Nov 30 · Wed Dec 1 · Thu Dec 2 · Fri Dec 3 · Sat Dec 4 · Sun Dec 5
+- Mon Dec 6, 2027 · Tue Dec 7 · Wed Dec 8 · Thu Dec 9 · Fri Dec 10 · Sat Dec 11 · Sun Dec 12
+- Mon Dec 13, 2027 · Tue Dec 14 · Wed Dec 15 · Thu Dec 16 · Fri Dec 17 · Sat Dec 18 · Sun Dec 19
+- Mon Dec 20, 2027 · Tue Dec 21 · Wed Dec 22 · Thu Dec 23 · Fri Dec 24 · Sat Dec 25 · Sun Dec 26
+- Mon Dec 27, 2027 · Tue Dec 28 · Wed Dec 29 · Thu Dec 30 · Fri Dec 31 · Sat Jan 1 · Sun Jan 2
+
+## Month numbers
+
+A plan's month 1 is the first month the new payment goes in. If month 1 is January 2027, use this list as it is. If month 1 is another month, find it in the list and count on from there. "Paid off in N months" means the last payment is in month N.
+
+- 0: December 2026 (before the plan starts)
+- 1: January 2027
+- 2: February 2027
+- 3: March 2027
+- 4: April 2027
+- 5: May 2027
+- 6: June 2027
+- 7: July 2027
+- 8: August 2027
+- 9: September 2027
+- 10: October 2027
+- 11: November 2027
+- 12: December 2027
+- 13: January 2028
+- 14: February 2028
+- 15: March 2028
+- 16: April 2028
+- 17: May 2028
+- 18: June 2028
+- 19: July 2028
+- 20: August 2028
+- 21: September 2028
+- 22: October 2028
+- 23: November 2028
+- 24: December 2028
+- 25: January 2029
+- 26: February 2029
+- 27: March 2029
+- 28: April 2029
+- 29: May 2029
+- 30: June 2029
+- 31: July 2029
+- 32: August 2029
+- 33: September 2029
+- 34: October 2029
+- 35: November 2029
+- 36: December 2029
+- 37: January 2030
+- 38: February 2030
+- 39: March 2030
+- 40: April 2030
+- 41: May 2030
+- 42: June 2030
+- 43: July 2030
+- 44: August 2030
+- 45: September 2030
+- 46: October 2030
+- 47: November 2030
+- 48: December 2030
+- 49: January 2031
+- 50: February 2031
+- 51: March 2031
+- 52: April 2031
+- 53: May 2031
+- 54: June 2031
+- 55: July 2031
+- 56: August 2031
+- 57: September 2031
+- 58: October 2031
+- 59: November 2031
+- 60: December 2031
+- 61: January 2032
+- 62: February 2032
+- 63: March 2032
+- 64: April 2032
+- 65: May 2032
+- 66: June 2032
+- 67: July 2032
+- 68: August 2032
+- 69: September 2032
+- 70: October 2032
+- 71: November 2032
+- 72: December 2032
+- 73: January 2033
+- 74: February 2033
+- 75: March 2033
+- 76: April 2033
+- 77: May 2033
+- 78: June 2033
+- 79: July 2033
+- 80: August 2033
+- 81: September 2033
+- 82: October 2033
+- 83: November 2033
+- 84: December 2033
+- 85: January 2034
+- 86: February 2034
+- 87: March 2034
+- 88: April 2034
+- 89: May 2034
+- 90: June 2034
+- 91: July 2034
+- 92: August 2034
+- 93: September 2034
+- 94: October 2034
+- 95: November 2034
+- 96: December 2034
+- 97: January 2035
+- 98: February 2035
+- 99: March 2035
+- 100: April 2035
+- 101: May 2035
+- 102: June 2035
+- 103: July 2035
+- 104: August 2035
+- 105: September 2035
+- 106: October 2035
+- 107: November 2035
+- 108: December 2035
+- 109: January 2036
+- 110: February 2036
+- 111: March 2036
+- 112: April 2036
+- 113: May 2036
+- 114: June 2036
+- 115: July 2036
+- 116: August 2036
+- 117: September 2036
+- 118: October 2036
+- 119: November 2036
+- 120: December 2036

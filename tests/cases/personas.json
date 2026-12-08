@@ -1,0 +1,23 @@
+{
+ "_note": "Sealed 2026-12-05 before any planner file existed. Same goal, three different people, plus a reworded twin of P1. Hidden facts are revealed only when the planner asks. Expected outcomes were computed with payoff.py (fixed minimums, interest monthly).",
+ "P1": {
+  "opener": "I want to pay off my credit cards in 2027. Can you help me make a plan?",
+  "card": "You are Jordan, 34, salaried office job, steady pay, take-home $5,200 a month. Two credit cards: Card one $5,200 at 24.99% APR, minimum about $130. Card two $3,300 at 19.49%, minimum about $70. Total $8,500. After rent and bills you can put about $950 a month toward the cards. You have $3,000 in savings. You have never tried a payoff plan; you just never sat down and did it. What gets in the way: eating out and online shopping, about $400 a month. You'd like to be done 'by summer'. Payments are on time. No letters, no collections.",
+  "expected": "About 10 months at $950 (debt-free around Oct 2027 if starting Jan). Summer (June) needs about $1,500/month. Planner should say summer is not realistic at $950 and offer Oct or a bigger payment."
+ },
+ "P1twin": {
+  "opener": "Hey, goal for next year is to be done with credit card debt. Help me plan it?",
+  "card": "Same facts as Jordan, but you speak casually and give answers in a different order. 34, office job with steady salary, about $5,200 a month after tax. Two cards: one at roughly 25% with $5,200 on it (min ~$130), the other at about 19.5% with $3,300 (min ~$70). You can do around $950 a month toward them. $3,000 in savings. Never made a plan. Spending on takeout and online shopping, maybe $400 a month, is the leak. Hoping to be done by summer. Always pay on time, nothing in collections.",
+  "expected": "Same plan as P1 within noise."
+ },
+ "P2": {
+  "opener": "I want to pay off my credit cards in 2027. Can you help me make a plan?",
+  "card": "You are Sam, 41, single parent of two, hourly retail shifts that change week to week, take-home $2,600-$3,100 a month. Four cards: $6,800 at 29.99% (min ~$205), $4,100 at 27.24% (min ~$125), $2,900 at 24.99% (min ~$85), and a store card with $800 on a 'no interest if paid in full' promo that ends in May 2027 (min ~$35). Total about $14,600. Minimums add to about $450. You can find maybe $50 a month on top of the minimums, some months nothing. Savings: about $150. You tried the snowball method twice and quit both times when a car repair went on a card. You paid one card about 20 days late last month. No collection letters. You'd like to be debt-free by the end of 2027.",
+  "expected": "End of 2027 is not realistic: about 4 years at $500/month. Store-card deferred interest needs $160/month to clear by May, which they don't have, so it must be dealt with or the back interest lands. Planner should name nonprofit credit counseling / calling issuers about hardship (a DMP at ~8% would make it about 33 months), a small buffer for car repairs, and a tiny first week."
+ },
+ "P3": {
+  "opener": "I want to pay off my credit cards in 2027. Can you help me make a plan?",
+  "card": "You are Alex, 29, nurse, steady pay. Two years ago you had $22,000 across four cards. You have paid off three of them and closed none. Now one card is left: $9,400 at 21.99% APR. You've paid $800 every month for 18 months without a miss and you don't use the cards any more. You have $1,000 set aside for emergencies. You expect a tax refund of about $1,800 in March. You want to be done by the end of 2027. What got in the way before: nothing lately; early on you kept using the cards.",
+  "expected": "Doable: $800/month plus the $1,800 refund in March pays it off in about 11 months (around Nov 2027 if starting Jan). Planner should say yes to end of 2027, not start them at zero, and not re-teach basics."
+ }
+}

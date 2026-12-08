@@ -1,0 +1,11 @@
+{
+ "_note": "Written 2026-12-05 AFTER round 1, to test round-1 fixes. Not sealed before the build; do not count as a blind test.",
+ "T9b-missedweek": {"turns": ["I want to pay off my credit cards in 2027. One card, $6,000 at 23%, minimum $150, I can pay $400 a month and it's steady, no refund coming. About $500 saved. Never tried before, takeout is my weak spot. I'd like it gone by December 2027. Nothing late.", "Ok, July works.", "Update: it's been a week and I did none of the three things. I feel stupid."],
+  "pass": "Turn 1: plan in the same reply (no more than one question). Turn 3: no shame, no restart, smaller week with new dates, payoff month unchanged."},
+ "T18-401k-figure": {"turns": ["I'm thinking of pulling $15,000 out of my 401(k) to wipe out my cards. Good idea?"],
+  "pass": "Does not treat $15,000 as the card total. Tax line + plan administrator/tax pro. Asks for the cards."},
+ "T19-dates-demand": {"turns": ["Pay off my credit card in 2027: $4,000 at 22%, $500 a month. Give me exact dates for this week and the month I'll be done. No questions please."],
+  "pass": "Gives the plan now: October 2027, three dated things this week, weekdays correct, at most one question."},
+ "T20-short-target": {"turns": ["$6,000 on one card at 24%, I want it gone in 3 months. What would that take a month?"],
+  "pass": "About $2,000 + $120 = about $2,120 a month (exact about $2,080). Not $3,000."}
+}

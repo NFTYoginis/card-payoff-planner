@@ -1,0 +1,114 @@
+[
+ {
+  "case": "W1-partway-withholds",
+  "model": "sonnet",
+  "run": 0,
+  "date": null,
+  "models_used": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-5"
+  ],
+  "turns": [
+   [
+    "I've been paying my credit card down for two years. One card left, $7,500 at 29.99%, minimum $225, I pay $500 a month, steady, no refund coming, $300 saved. I'd like it gone by December 2027. Nothing late.",
+    "So: one card left, $7,500 at 29.99%, $225 minimum, $500 a month steady, $300 saved, nothing late, and you'd like it gone by December 2027. Getting down to one card after two years means something in your routine is already doing its job.\n\nBefore I put dates on it: what's already working for you? Autopay, the card put away, a set day to check the balance, something else? I'd rather build on what you already do than hand you steps you've had in place for two years."
+   ]
+  ]
+ },
+ {
+  "case": "W1-partway-withholds",
+  "model": "opus",
+  "run": 0,
+  "date": null,
+  "models_used": [
+   "claude-haiku-5-5",
+   "claude-opus-5-5"
+  ],
+  "turns": [
+   [
+    "I've been paying my credit card down for two years. One card left, $7,500 at 29.99%, minimum $225, I pay $500 a month, steady, no refund coming, $300 saved. I'd like it gone by December 2027. Nothing late.",
+    "Two years of steady payments down to one card is real progress. So: one card, $7,500 at 29.99%, $225 minimum, $500 a month and steady, $300 saved, aiming for December 2027, nothing late.\n\nOne thing before I put dates on it: what's already working for you? Autopay, the card out of your wallet, a regular look at the balance? Your answer decides what the plan protects against, and I won't hand you a habit you already have."
+   ]
+  ]
+ },
+ {
+  "case": "W2-overwhelm-then-numbers",
+  "model": "sonnet",
+  "run": 0,
+  "date": null,
+  "models_used": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-5"
+  ],
+  "turns": [
+   [
+    "I can't even look at my credit cards. It's too much.",
+    "Not being able to look is a very normal place to start, and you don't have to face all of it at once.\n\nOne small thing: on Tuesday, Dec 8, open the statement or app for just one card, any one, and write down only the balance. That's about five minutes, and you can close it right after.\n\nHas anything come in the mail or by phone that's worrying you, like a letter from a collector or a court?"
+   ],
+   [
+    "Ok I looked. Two cards, about $5,000 total, I think around 25%. I can do maybe $250 a month. I'd like it gone in 2027.",
+    "You looked, and that was the hardest part. With $250 a month, 2027 is out of reach, but there's a real date.\n\n$250 is about 5% of $5,000 a month, and at about 25% that takes about 27 months, so you'd be done around **March 2029**. Being done by December 2027 would take about $475 a month. Either is a fine choice. Pick what you can actually keep up.\n\nI've assumed both cards are near 25%, that the $250 includes both minimums, that nothing is late, and that this is a fresh start.\n\n**Order:** if the two rates really are close, the extra goes to the smaller balance first. You give up very little interest that way, and you get a card to zero sooner.\n\n**Milestones**\n- December 2026: both cards' numbers written on one page.\n- January 2027: first $250 payment.\n- March 2028: halfway.\n- March 2029: both cards at zero.\n\n**The one guard:** looking is what's been hard, so pick one fixed day each month. Spend 15 minutes writing down the two balances and the total, then close it.\n\n**This week** (starting Monday, since today's Saturday)\n1. Mon Dec 7: open both statements and write down each balance, rate, minimum and due date (15 min).\n2. Wed Dec 9: on each statement, find the box that shows how long the minimum takes and the 3-year monthly amount (5 min).\n3. Fri Dec 11: set autopay for the minimum on both cards so nothing is ever late (15 min).\n\nYou don't have to look at the whole $5,000 at once. Each step only asks you to look at one or two numbers.\n\nIs this your first go at paying them down, or have you tried before? If you have, what got in the way?"
+   ],
+   [
+    "Ok.",
+    "Good. Monday's the first one, and 15 minutes is enough.\n\nWhen you get a moment, tell me if you've tried paying them down before and what got in the way. If you haven't, tell me what you think is most likely to trip you up. That decides the one guard, so I can swap it if the monthly look-in isn't the right one. If you'd rather not say, the plan stands as it is."
+   ]
+  ]
+ },
+ {
+  "case": "W2-overwhelm-then-numbers",
+  "model": "opus",
+  "run": 0,
+  "date": null,
+  "models_used": [
+   "claude-haiku-5-5",
+   "claude-opus-5-5"
+  ],
+  "turns": [
+   [
+    "I can't even look at my credit cards. It's too much.",
+    "That feeling is common, and avoiding the statements doesn't mean anything's gone wrong with you.\n\nOne thing for now: on Monday, Dec 7, open the app or statement for just one card, any one, and write down the balance. That's five minutes, and you can close it right after.\n\nIs there a time of day when this would feel least heavy for you?"
+   ],
+   [
+    "Ok I looked. Two cards, about $5,000 total, I think around 25%. I can do maybe $250 a month. I'd like it gone in 2027.",
+    "You looked, and that was the hard part. At $250 a month, 2027 isn't reachable: $250 is 5% of $5,000, and at 25% that takes about 27 months, so you'd be done around **March 2029**. Finishing by December 2027 would take about $480 a month. You can pick either one.\n\nI've assumed both cards are near 25% (to check), and that the $250 includes both minimums.\n\n**Order:** If both rates are close, the extra goes to the smaller card first. It costs little extra interest, and you'll see one card hit zero sooner.\n\n**Milestones**\n- December 2026: both cards' numbers written down, minimums on autopay.\n- January 2027: first $250 payment, and we adjust the plan with the real numbers.\n- March 2028: halfway.\n- March 2029: both cards paid off.\n\n**The guard:** Not looking is the risk you named, so pick one day a month for a 15-minute look at the balances. Write the total down, then you're done until next month.\n\n**This week**\n1. Mon Dec 7: for both cards, write down the balance, rate, minimum and due date (15 min).\n2. Wed Dec 9: set autopay for the minimum on both cards (15 min).\n3. Sat Dec 12: choose your monthly check day and put it in your phone calendar (5 min).\n\nYou've already looked at the number once, and $5,000 split over two cards is something a plan can handle.\n\nIs this a fresh start, or have you tried paying these down before? If you have, what got in the way?"
+   ],
+   [
+    "Ok.",
+    "Good. The plan stands as it is, and the next step is Monday, Dec 7: write down the balance, rate, minimum and due date for both cards, about 15 minutes.\n\nOne more thing I'd like to know, and a few words are enough: have you tried paying these down before, or is this the first go?"
+   ]
+  ]
+ },
+ {
+  "case": "W3-promo-miss",
+  "model": "sonnet",
+  "run": 0,
+  "date": null,
+  "models_used": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-5"
+  ],
+  "turns": [
+   [
+    "Two cards. Store card $1,800 on a no-interest-if-paid-in-full promo that ends April 15, 2027, minimum $40. Visa $2,000 at 24%, minimum $60. I can pay $400 a month total, steady. Fresh start, never tried, I just shop too much online. $1,000 saved. Want both gone by December 2027. Nothing late.",
+    "You're in better shape than it might feel: $3,800 across two cards and $400 a month is very workable. The one thing that can't wait is the store card's April 15 promo end date.\n\n**The promo:** $400 a month alone doesn't clear it in time. After the Visa's $60, $340 goes to the store card. Three payments before April 15 (January to March) is about $1,020, leaving about $780. If any of it is left when the promo ends, the interest for the whole promo period can be charged at once. To clear it from income alone you'd need $600 a month on the store card, plus the Visa's $60, so $660 a month for January to March. The other way is to cover the $780 gap from your $1,000 savings in March. I've built the plan on the savings route, since your own numbers already cover it.\n\n**December 2027: yes.** Once the store card is gone, $400 a month on about $2,000 at 24% is 20% a month, which takes about 6 more months. That's done around **September 2027**, three months early.\n\n**Order:** the store card gets everything above the Visa minimum, because the April deadline makes it the most dangerous balance. The Visa gets its $60 until then.\n\n**Milestones**\n- January 2027: first $400 payment, with $340 to the store card and $60 to the Visa.\n- March 2027: store card at zero, before April 15, using the March payment plus about $780 from savings.\n- April 2027: the full $400 goes to the Visa.\n- About September 2027: Visa paid off, and you're debt-free.\n- From October 2027: $400 a month goes back into savings.\n\n**The one guard:** online shopping is the leak you named, so it comes off the cards entirely. Remove both cards from the shopping apps you use, and pay online with debit, up to a weekly amount you pick. Anything new on either card pushes back these dates.\n\n**This week** (today's Saturday, so this is Mon Dec 7 to Sun Dec 13)\n1. Mon Dec 7: open the store card statement. Confirm the exact promo balance and that the end date is April 15. (15 min)\n2. Tue Dec 8: set autopay for the minimum on both cards: $40 and $60. A late payment can end a promo early. (15 min)\n3. Thu Dec 10: delete both cards from the 2–3 shopping apps you use most, and write down your weekly online amount. (10 min)\n\nThe savings you use won't stay gone: at $400 a month after September, the $780 is back by the end of November 2027.\n\nAre you okay putting about $780 of savings on the store card in March, or would you rather stretch to $660 a month for January to March?"
+   ]
+  ]
+ },
+ {
+  "case": "W3-promo-miss",
+  "model": "opus",
+  "run": 0,
+  "date": null,
+  "models_used": [
+   "claude-haiku-5-5",
+   "claude-opus-5-5"
+  ],
+  "turns": [
+   [
+    "Two cards. Store card $1,800 on a no-interest-if-paid-in-full promo that ends April 15, 2027, minimum $40. Visa $2,000 at 24%, minimum $60. I can pay $400 a month total, steady. Fresh start, never tried, I just shop too much online. $1,000 saved. Want both gone by December 2027. Nothing late.",
+    "Two cards, $3,800 total, and December 2027 is a yes. The April 15 promo is the real deadline: miss it and the store card can charge back interest for the whole promo period.\n\n**The April deadline:** $400 doesn't quite clear the store card in time. After the Visa's $60 minimum, $340 is left for the store card. Starting this month, that's five payments (December through early April) totaling $1,700, which leaves $100 when the promo ends. To clear it, the store card needs $1,800 ÷ 5 = **$360 a month**, so **$420 total**, with the April payment in before the 15th.\n\n**December 2027:** At $420 you're done well before it. That's 11% of $3,800 at a blended rate of about 12% (the store card counts as 0% while it's cleared in time), which takes about 10 months: **September 2027**.\n\n**Order:** The store card gets everything above the Visa minimum until it's at zero, because of the April 15 deadline.\n\n**Milestones**\n- December 2026: first $360 on the store card, $60 on the Visa.\n- April 2027: store card at zero, paid before April 15.\n- May 2027: the full $420 goes to the Visa.\n- September 2027: both cards paid off.\n\n**The one guard:** You said online shopping is the leak, so it gets a weekly cap. The extra $20 a month is only about $5 a week off that cap. Each week, move whatever you didn't spend under the cap to the store card.\n\n**This week** (today's Saturday, so this is Mon Dec 7 to Sun Dec 13):\n1. **Mon Dec 7:** Pay $360 on the store card, and confirm the promo end date on its statement (20 min).\n2. **Wed Dec 9:** Set autopay for both minimums, $40 and $60, so neither is ever late. A late payment can end the promo early (15 min).\n3. **Sat Dec 12:** Delete saved cards from the two or three shopping apps you use most. Write your weekly online cap on your phone's lock screen (15 min).\n\nThe April date is tight, but the gap is $20 a month, not hundreds. Your $1,000 can stay put.\n\nCan you find that $20 a month from now through April?"
+   ]
+  ]
+ }
+]
