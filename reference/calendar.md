@@ -4,7 +4,7 @@ Use this file for every weekday and every month in a plan. Do not work out a wee
 
 ## Weeks (Monday to Sunday), December 2026 to December 2027
 
-Find the week that holds today's date. "This week" is that week. If today is Friday, Saturday or Sunday, plan "this week" as the coming Monday to Sunday and say so.
+Find today's date. "This week" is the next seven days, today included, so it may run into the next line.
 
 - Mon Nov 30, 2026 · Tue Dec 1 · Wed Dec 2 · Thu Dec 3 · Fri Dec 4 · Sat Dec 5 · Sun Dec 6
 - Mon Dec 7, 2026 · Tue Dec 8 · Wed Dec 9 · Thu Dec 10 · Fri Dec 11 · Sat Dec 12 · Sun Dec 13

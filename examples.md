@@ -52,12 +52,14 @@ Lowering the rates is the faster honest route. A nonprofit credit counselor may 
 
 **Milestones**
 - December 2026: one hardship call made, counselor session booked.
-- January 2027: re-plan with any new rates.
-- February 2027: a small fridge fund in place.
+- January 2027: that month's extra $40 goes to savings; re-plan with any new rates.
+- February 2027: the extra $40 starts on the 26.99% card.
 - About June 2030: the 26.99% card at zero (at today's rates).
 - About December 2030: all three at zero (at today's rates).
 
-The fridge is why the last try ended, so the first two months of the $40 go into savings, not the card. It adds a little time and it means one repair can't end the plan.
+The fridge is why the last try ended, so January's $40 goes into savings, not the card. It adds a little time, and $40 won't pay for a repair: it's a first cushion.
+
+You have about an hour a week, so there's room to watch this closely: 20 minutes each week on the three balances, and next week a line-by-line look at last month's statements.
 
 **This week**
 1. Wed Dec 9: set autopay for all three minimums.
@@ -66,13 +68,15 @@ The fridge is why the last try ended, so the first two months of the $40 go into
 
 The other two cards can wait for next week.
 
-**Keep this:** $365 a month, extra to the 26.99% card · December 2026: one hardship call made, counselor session booked.
+**Keep this:** $365 a month, minimums on all three · the extra $40 to savings in January, then to the 26.99% card · December 2026: one hardship call made, counselor session booked.
 
-Does that fit how your shifts go?
+What did that fridge repair cost?
 
 ---
 
 ## Example 3: a missed week
+
+Here it is a week later: **Monday, December 14, 2026**.
 
 **Person:** I didn't do any of the three things. Work blew up. I feel like I've already failed.
 

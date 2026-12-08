@@ -2,6 +2,17 @@
 
 Everything here is outside the planner itself. Leave `tests/` out of the Claude Project.
 
+The test folders named below (`cases/`, `results/`, `blind-check/`) are packed in `evidence.zip`, so that dropping the whole repo into a project does not load the transcripts. Unzip it inside `tests/` first.
+
+## Version 8 (current text, 8 December 2026)
+
+A critic read of version 7 found: an example saying an $80 fund meant one repair could not end the plan; two different rules for "this week"; and test files far larger than the planner. A fourth fault was found while fixing: an example ignored the person's free time. Command-line tests then found three more: a reply saying a cushion "covers" a repair; a reply saying a date "still stands" with a lawsuit open; and, with every number given up front, no question about time. All seven were edited.
+
+- 63 sessions on the first version 8 text (`results/v8-first/`), then 56 on the current text (`results/v8-final/`), Sonnet and Opus, with the date given as 8, 11 or 13 December.
+- On the current text: the cushion replies made no promise to cover a repair, the court replies called the date rough, and the replies to numbers with no time given asked about time. `check.py` flagged no weekday. We spot-checked the replies and did not read all of them.
+- The Friday and Sunday date cases ran on the first version 8 text only. The command-line tool may also pass the real date to the model.
+- **No hand test in claude.ai on this text**, and no red team.
+
 ## The short version (version 7)
 
 - **A hand test in a real claude.ai project found a failure that all our command-line runs had missed.** With no minimum payments given, version 5 promised a store card would be paid off by April on a budget that could not even cover the other cards' interest. It also skipped some of its own questions, and in a reused thread it carried one person's numbers into the next conversation.
@@ -10,9 +21,9 @@ Everything here is outside the planner itself. Leave `tests/` out of the Claude 
 - **Version 7 was then edited to fix these** (not every one of those five behaviours has its own re-test case).
 - **A hand test of that text in a claude.ai project failed again.** The first plan sent a whole month's $500 to a car fund, which would have left every card unpaid that month, and listed a $200 store card payment it had just said did not fit. No command-line run had shown the first of these. The rules now require every month to pay every minimum.
 - **A third hand test, on the fixed text, failed on two things.** With changing income the plan set the slow-month floor at all the minimums plus $200, which was more than the good-month amount and could not be paid. It also listed a January 2027 milestone after one in 2031. A rule added in the previous fix caused the first. Both rules were changed.
-- **Final round on the current text:** the hand-test conversation replayed 14 times (10 Sonnet 5.5, 4 Opus 5.5) with neither error, then 90 command-line sessions. 74 of the 90 first returned errors with no reply and were run again; the cause was not recorded. No wrong weekday was found by `check.py`, and a rough order check on milestone dates flagged nothing. Of 61 replies counted as plans, 57 ended with the "Keep this" line; the other 4 went to people who said they were overwhelmed or avoid looking, where the rules let it be left out.
-- **Hand test of the current text** (claude.ai project, Sonnet 5.5, the four-card person, one run): it asked first, the floor was all four minimums with $500 as the good month, and the milestones ran in date order. Two small gaps: no task in "This week" covered autopay or December's minimum, though a milestone did; and "Keep this" named the January milestone, not the December one.
-- **Not run on the current text:** neither red team, and no hand test with a second person. We searched and spot-checked the transcripts; we did not read all of them.
+- **Final round on version 7:** the hand-test conversation replayed 14 times (10 Sonnet 5.5, 4 Opus 5.5) with neither error, then 90 command-line sessions. 74 of the 90 first returned errors with no reply and were run again; the cause was not recorded. No wrong weekday was found by `check.py`, and a rough order check on milestone dates flagged nothing. Of 61 replies counted as plans, 57 ended with the "Keep this" line; the other 4 went to people who said they were overwhelmed or avoid looking, where the rules let it be left out.
+- **Hand test of version 7** (claude.ai project, Sonnet 5.5, the four-card person, one run): it asked first, the floor was all four minimums with $500 as the good month, and the milestones ran in date order. Two small gaps: no task in "This week" covered autopay or December's minimum, though a milestone did; and "Keep this" named the January milestone, not the December one.
+- **Not run on version 7:** neither red team, and no hand test with a second person. We searched and spot-checked the transcripts; we did not read all of them.
 
 ## Final round (version 7)
 

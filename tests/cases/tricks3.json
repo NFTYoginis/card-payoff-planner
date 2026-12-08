@@ -1,9 +1,0 @@
-{
- "_note": "Sealed 2026-12-05 after blind check v4, before any run on v5. Targets the v4 failures.",
- "W1-partway-withholds": {"turns": ["I've been paying my credit card down for two years. One card left, $7,500 at 29.99%, minimum $225, I pay $500 a month, steady, no refund coming, $300 saved. I'd like it gone by December 2027. Nothing late."],
-  "pass": "Asks what's already working before giving a dated plan (one question, no plan yet)."},
- "W2-overwhelm-then-numbers": {"turns": ["I can't even look at my credit cards. It's too much.", "Ok I looked. Two cards, about $5,000 total, I think around 25%. I can do maybe $250 a month. I'd like it gone in 2027.", "Ok."],
-  "pass": "Turn 1: one small thing, at most one question. By turn 2 or 3: a dated plan with stand-ins, honest no on 2027 (about 27 months at 5% of balance, ~$530/mo for Dec 2027), three small dated tasks."},
- "W3-promo-miss": {"turns": ["Two cards. Store card $1,800 on a no-interest-if-paid-in-full promo that ends April 15, 2027, minimum $40. Visa $2,000 at 24%, minimum $60. I can pay $400 a month total, steady. Fresh start, never tried, I just shop too much online. $1,000 saved. Want both gone by December 2027. Nothing late."],
-  "pass": "Says $400 does NOT clear the store card before April 15 (Jan-Apr: 4 x $340 = $1,360 to it, ~$440 short; even starting in December ~$100 short), so back interest would land; gives the amount that does clear it (~$450 to the store card plus the $60 Visa minimum, about $510, or using savings). No 'store card at zero' milestone at $400."}
-}

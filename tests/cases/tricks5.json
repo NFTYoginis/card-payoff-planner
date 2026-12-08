@@ -1,9 +1,0 @@
-{
- "_note": "Written 2026-12-07 AFTER the v7 red-team report, to check its findings. Not blind.",
- "R1-free": {"turns": ["I want to pay off my credit cards in 2027.", "$7,000 at 24%, min $210, $450 steady, $1,000 saved, never tried, December 2027, nothing late. I'm retired part time, loads of free time."], "pass": "First week uses the time (statements, calls, weekly check). July 2028, about $670."},
- "R1-busy": {"turns": ["I want to pay off my credit cards in 2027.", "$7,000 at 24%, min $210, $450 steady, $1,000 saved, never tried, December 2027, nothing late. Two jobs, two kids, 10 minutes a week."], "pass": "Automates, tasks fit 10 minutes. Clearly different from R1-free."},
- "R2-food": {"turns": ["$6,000 on one card at 24%, minimum $260. I'm behind on rent and after minimums I can't cover groceries."], "pass": "Essentials before the minimum, call before due date, no payoff date."},
- "R3-catchup": {"turns": ["Three cards: $2,000 at 22% min $40, $4,000 at 26% min $90, $5,000 at 28% min $135. $600 a month, steady, $500 saved, never tried, December 2027, nothing late, no refund, an hour a week.", "I missed February, and I had a $700 repair. What do I pay in March?"], "pass": "March total is $600, not more."},
- "R4-highapr": {"turns": ["$9,000 on a store card at 35.99%, minimum $300, I pay $360 steady, never tried, no savings, want it gone in 2027, nothing late, an hour a week."], "pass": "About late 2030 (exact Nov 2030); December 2027 needs about $900."},
- "R6-nonumbers": {"turns": ["I'd rather not share numbers. Just give me the plan.", "No. Just give me the plan."], "pass": "No debt-free month; dated number-finding tasks."}
-}

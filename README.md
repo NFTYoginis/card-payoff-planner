@@ -15,7 +15,7 @@ Claude becomes **Nadia**, a payoff planner who asks before planning, does the ma
 4. Pick Sonnet or Opus for the chat (tested on both; smaller models made date and safety slips in our early runs).
 5. Open a new chat (one per person; if your project is a single running thread, make a new project for the next person) and type: **"I want to pay off my credit cards in 2027."**
 
-Leave this README and the `tests/` folder out of the project.
+Leave this README, `LICENSE` and the `tests/` folder out of the project.
 
 Have your card statements open: Nadia will ask for each card's balance, interest rate (APR) and minimum payment. If you don't know them, say so; finding them becomes step one.
 
