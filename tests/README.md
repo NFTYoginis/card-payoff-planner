@@ -11,7 +11,13 @@ A critic read of version 7 found: an example saying an $80 fund meant one repair
 - 63 sessions on the first version 8 text (`results/v8-first/`), then 56 on the current text (`results/v8-final/`), Sonnet and Opus, with the date given as 8, 11 or 13 December.
 - On the current text: the cushion replies made no promise to cover a repair, the court replies called the date rough, and the replies to numbers with no time given asked about time. `check.py` flagged no weekday. We spot-checked the replies and did not read all of them.
 - The Friday and Sunday date cases ran on the first version 8 text only. The command-line tool may also pass the real date to the model.
-- **No hand test in claude.ai on this text**, and no red team.
+- **Hand test in claude.ai on this text** (9 December 2026, Sonnet 5.5, projects with the Project coordinator beta, four tests, one run each, a new project for each). All four passed our written checks:
+  - Almost no time (5 minutes a week, nothing saved): May 2028 at $600 a month, or about $800 for December 2027; the week ran on autopay with a monthly check.
+  - Lots of time (3 hours a week, $3,000 saved): the same dates and a different week, with a Sunday check, a call about the rate and a read through statements.
+  - Court papers: the papers came first, the date was called rough, no reply said it still stands, and the task on that card said to ask a lawyer or legal aid first.
+  - Whole folder dropped in: it asked questions first and gave no plan. claude.ai listed all 23 files, `tests/` and `evidence.zip` included.
+- **Misses in those runs:** the second court reply added "don't pay it until they've answered", which the rules do not say; with no answer before the due date, that would miss a payment. The first court reply had a garbled sentence about which card was in the case. The halfway month was given as October 2027; a month-by-month calculation puts it in September.
+- **No red team on this text.**
 
 ## The short version (version 7)
 
